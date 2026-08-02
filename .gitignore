@@ -1,0 +1,6 @@
+github.pem
+.terraform/
+.import/
+*.tfstate
+*.tfstate.*
+*.tfplan
